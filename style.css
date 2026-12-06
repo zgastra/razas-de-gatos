@@ -1,0 +1,137 @@
+html {
+    scroll-behavior: smooth; /* Hace que al hacer clic en el botón baje suavemente */
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #fff3e0; /* Fondo crema suave */
+    color: #080808;
+}
+
+/* Barra superior */
+.navbar {
+    background-color: brown;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+
+/* Portada */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url("Captura de pantalla 2026-12-03 144223.png") center center / cover no-repeat;
+}
+
+.contenedor {
+    text-align: center;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.boton-redireccion {
+    background-color: brown;
+    color: white;
+    padding: 12px 25px;
+    display: inline-block;
+    margin-top: 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton-redireccion:hover {
+    background-color: darkred;
+    transform: scale(1.05);
+}
+
+/* Sección de Tarjetas */
+.seccion-razas {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.tarjeta {
+    background-color: white;
+    border-radius: 10px;
+    width: 280px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 200px; 
+    object-fit: cover; 
+    border-radius: 8px;
+}
+
+/* Pie de página */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+/* Sección Sobre Nosotros */
+.sobre-nosotros {
+    padding: 60px 20px;
+    background-color: white; /* Contrasta bonito con el fondo crema */
+}
+
+.contenedor-nosotros {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap; /* Hace que se adapte a pantallas pequeñas */
+}
+
+.contenedor-nosotros img {
+    width: 100%;
+    max-width: 380px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.texto-nosotros {
+    flex: 1;
+    min-width: 280px;
+    text-align: left;
+}
+
+.texto-nosotros h2 {
+    color: brown;
+    margin-top: 0;
+}
+
+.texto-nosotros p {
+    line-height: 1.6;
+    font-size: 16px;
+}
